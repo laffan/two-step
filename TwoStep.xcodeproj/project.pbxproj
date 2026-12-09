@@ -1,0 +1,771 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		588C2CC333A1B923EDD50F2E /* TwoStepWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0CB50789D469D980FAF95B01 /* TwoStepWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6CE608C28F9D52FDAF91DE8E /* TwoStepWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F33AE74301D23759D183B058 /* TwoStepWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		ED4B4EA644591F4DBCC30A96 /* TwoStepWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 347A5F7E2F7AE4F7750F365C /* TwoStepWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5536A347DEFE022C2A243920 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3F7340FEA179BB80AA17DD49;
+			remoteInfo = TwoStepWidgets;
+		};
+		82D98C67900D9BE8095020C9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2D81CF5A9F6648FA87966E72;
+			remoteInfo = TwoStepWatch;
+		};
+		D275502C38A7C28C4CE01FA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C5686E1FE87D59F721E160A0;
+			remoteInfo = TwoStepWatchWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		611562E986CF4D4A92FBCFA5 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				588C2CC333A1B923EDD50F2E /* TwoStepWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4AFBEA31A729DA20137E4B6 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				6CE608C28F9D52FDAF91DE8E /* TwoStepWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		40CC3E52496AB47D67DF5022 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				ED4B4EA644591F4DBCC30A96 /* TwoStepWatchWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		8AAAE9D1F9B5E54F50A29BF3 /* TwoStep.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwoStep.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CB50789D469D980FAF95B01 /* TwoStepWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TwoStepWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F33AE74301D23759D183B058 /* TwoStepWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwoStepWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		347A5F7E2F7AE4F7750F365C /* TwoStepWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TwoStepWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B51D13789FB3FEA0D62449FD /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		21E82FC0F361AD1055932C8D /* Sync */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		64F173B20CF52E7C1F9C876E /* iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		20BA22FEBDD0FBAB97DB0081 /* Watch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		1351A61C19A981F75F1B0C0D /* Widgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		D5B807729C9161D8C6C93C82 /* Config */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		35F04BABD125753F98BCBB33 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3F3BAEB4A6A98CF6FFF9636 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E0FA959804B75B869C05B89 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B82B14283B1BEA866D79310F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (
+				B51D13789FB3FEA0D62449FD /* Shared */,
+				21E82FC0F361AD1055932C8D /* Sync */,
+				64F173B20CF52E7C1F9C876E /* iOS */,
+				20BA22FEBDD0FBAB97DB0081 /* Watch */,
+				1351A61C19A981F75F1B0C0D /* Widgets */,
+				D5B807729C9161D8C6C93C82 /* Config */,
+				86024CAD1E83101D97359D73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8AAAE9D1F9B5E54F50A29BF3 /* TwoStep.app */,
+				0CB50789D469D980FAF95B01 /* TwoStepWidgets.appex */,
+				F33AE74301D23759D183B058 /* TwoStepWatch.app */,
+				347A5F7E2F7AE4F7750F365C /* TwoStepWatchWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		14285B592E19A090D2C9C03B /* TwoStep */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24B324FCFAA701D21893092E /* Build configuration list for PBXNativeTarget "TwoStep" */;
+			buildPhases = (
+				B5F541A464D432564586C83A /* Sources */,
+				35F04BABD125753F98BCBB33 /* Frameworks */,
+				B56033FFB7B1F34605118392 /* Resources */,
+				611562E986CF4D4A92FBCFA5 /* Embed Foundation Extensions */,
+				D4AFBEA31A729DA20137E4B6 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A8FF62C16B7A7B308D02F7DA /* PBXTargetDependency */,
+				A7B1EC23CE68991ADE476573 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				64F173B20CF52E7C1F9C876E /* iOS */,
+				B51D13789FB3FEA0D62449FD /* Shared */,
+				21E82FC0F361AD1055932C8D /* Sync */,
+			);
+			name = TwoStep;
+			packageProductDependencies = (
+			);
+			productName = TwoStep;
+			productReference = 8AAAE9D1F9B5E54F50A29BF3 /* TwoStep.app */;
+			productType = com.apple.product-type.application;
+		};
+		3F7340FEA179BB80AA17DD49 /* TwoStepWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6F49772680E65D6260843A3 /* Build configuration list for PBXNativeTarget "TwoStepWidgets" */;
+			buildPhases = (
+				B57B4357A17D60FA8B60DCFF /* Sources */,
+				B3F3BAEB4A6A98CF6FFF9636 /* Frameworks */,
+				CBB57BB3AEEF16B6E8BF5662 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1351A61C19A981F75F1B0C0D /* Widgets */,
+				B51D13789FB3FEA0D62449FD /* Shared */,
+			);
+			name = TwoStepWidgets;
+			packageProductDependencies = (
+			);
+			productName = TwoStepWidgets;
+			productReference = 0CB50789D469D980FAF95B01 /* TwoStepWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		2D81CF5A9F6648FA87966E72 /* TwoStepWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EF872F224C00B92C5EC8DA74 /* Build configuration list for PBXNativeTarget "TwoStepWatch" */;
+			buildPhases = (
+				8863AE208B956EC0EAE9B366 /* Sources */,
+				7E0FA959804B75B869C05B89 /* Frameworks */,
+				E6DEE68616445F0D4629E419 /* Resources */,
+				40CC3E52496AB47D67DF5022 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				295E538E4E92ED16A11A8494 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				20BA22FEBDD0FBAB97DB0081 /* Watch */,
+				B51D13789FB3FEA0D62449FD /* Shared */,
+				21E82FC0F361AD1055932C8D /* Sync */,
+			);
+			name = TwoStepWatch;
+			packageProductDependencies = (
+			);
+			productName = TwoStepWatch;
+			productReference = F33AE74301D23759D183B058 /* TwoStepWatch.app */;
+			productType = com.apple.product-type.application;
+		};
+		C5686E1FE87D59F721E160A0 /* TwoStepWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B6333944FE920900A830454 /* Build configuration list for PBXNativeTarget "TwoStepWatchWidgets" */;
+			buildPhases = (
+				335C50B2282AD754E8891306 /* Sources */,
+				B82B14283B1BEA866D79310F /* Frameworks */,
+				6CFF411E3F696DBFA81EFC1F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1351A61C19A981F75F1B0C0D /* Widgets */,
+				B51D13789FB3FEA0D62449FD /* Shared */,
+			);
+			name = TwoStepWatchWidgets;
+			packageProductDependencies = (
+			);
+			productName = TwoStepWatchWidgets;
+			productReference = 347A5F7E2F7AE4F7750F365C /* TwoStepWatchWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					14285B592E19A090D2C9C03B = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					3F7340FEA179BB80AA17DD49 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					2D81CF5A9F6648FA87966E72 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					C5686E1FE87D59F721E160A0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = CE36D6306C17890370B358E3 /* Build configuration list for PBXProject "TwoStep" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				14285B592E19A090D2C9C03B /* TwoStep */,
+				3F7340FEA179BB80AA17DD49 /* TwoStepWidgets */,
+				2D81CF5A9F6648FA87966E72 /* TwoStepWatch */,
+				C5686E1FE87D59F721E160A0 /* TwoStepWatchWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B56033FFB7B1F34605118392 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBB57BB3AEEF16B6E8BF5662 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6DEE68616445F0D4629E419 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CFF411E3F696DBFA81EFC1F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B5F541A464D432564586C83A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B57B4357A17D60FA8B60DCFF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8863AE208B956EC0EAE9B366 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		335C50B2282AD754E8891306 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A8FF62C16B7A7B308D02F7DA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3F7340FEA179BB80AA17DD49 /* TwoStepWidgets */;
+			targetProxy = 5536A347DEFE022C2A243920 /* PBXContainerItemProxy */;
+		};
+		A7B1EC23CE68991ADE476573 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2D81CF5A9F6648FA87966E72 /* TwoStepWatch */;
+			targetProxy = 82D98C67900D9BE8095020C9 /* PBXContainerItemProxy */;
+		};
+		295E538E4E92ED16A11A8494 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C5686E1FE87D59F721E160A0 /* TwoStepWatchWidgets */;
+			targetProxy = D275502C38A7C28C4CE01FA1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F92342D639F5EB1F17814928 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		1C975574F542F7CAF04D17D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		48703D817601625B470CF8D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStep.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F5798461C4E3574B6186D7F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStep.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F41D1765F1137DFACE97D623 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStepWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/TwoStepWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5FF687BF4325D6C2B9EC0C39 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStepWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/TwoStepWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		BBA52D60FADC3D38D0BCBA5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStepWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/TwoStepWatch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.laffan.twostep;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		CB62DE14A48DAE695ECAF3CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStepWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/TwoStepWatch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.laffan.twostep;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		DA9170BA48C3217EADD87B91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStepWatchWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/TwoStepWatchWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		E971D889759C6313A8C863B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/TwoStepWatchWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/TwoStepWatchWidgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.laffan.twostep.watchkitapp.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CE36D6306C17890370B358E3 /* Build configuration list for PBXProject "TwoStep" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F92342D639F5EB1F17814928 /* Debug */,
+				1C975574F542F7CAF04D17D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24B324FCFAA701D21893092E /* Build configuration list for PBXNativeTarget "TwoStep" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48703D817601625B470CF8D5 /* Debug */,
+				F5798461C4E3574B6186D7F6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D6F49772680E65D6260843A3 /* Build configuration list for PBXNativeTarget "TwoStepWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F41D1765F1137DFACE97D623 /* Debug */,
+				5FF687BF4325D6C2B9EC0C39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EF872F224C00B92C5EC8DA74 /* Build configuration list for PBXNativeTarget "TwoStepWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBA52D60FADC3D38D0BCBA5E /* Debug */,
+				CB62DE14A48DAE695ECAF3CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B6333944FE920900A830454 /* Build configuration list for PBXNativeTarget "TwoStepWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA9170BA48C3217EADD87B91 /* Debug */,
+				E971D889759C6313A8C863B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
