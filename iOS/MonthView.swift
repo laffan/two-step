@@ -10,7 +10,9 @@ struct MonthView: View {
 
     @Environment(\.scenePhase) private var scenePhase
 
-    private let columns = Array(repeating: GridItem(.flexible(), spacing: 6), count: 7)
+    private var columns: [GridItem] {
+        Array(repeating: GridItem(.flexible(), spacing: 6), count: 7)
+    }
 
     var body: some View {
         VStack(spacing: 0) {

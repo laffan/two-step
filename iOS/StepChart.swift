@@ -17,7 +17,7 @@ struct StepChart: View {
     private var count: Int { max(buckets.count, 1) }
 
     /// Space left between neighbouring bars: a fifth of each bar's slot.
-    private let barGap: TimeInterval = TimeInterval(StepStore.bucketMinutes * 60) * 0.2
+    private var barGap: TimeInterval { TimeInterval(StepStore.bucketMinutes * 60) * 0.2 }
 
     private var yMax: Int {
         max(buckets.map(\.steps).max() ?? 0, 100)
