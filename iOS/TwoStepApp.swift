@@ -11,7 +11,7 @@ struct TwoStepApp: App {
 
     var body: some Scene {
         WindowGroup {
-            DayView()
+            RootView()
         }
     }
 }

@@ -469,7 +469,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -505,7 +505,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -540,7 +540,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/TwoStepWidgets-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -572,7 +572,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/TwoStepWidgets-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -606,7 +606,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/TwoStepWatch-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.laffan.twostep;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -638,7 +638,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/TwoStepWatch-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.laffan.twostep;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -668,7 +668,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/TwoStepWatchWidgets-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -698,7 +698,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/TwoStepWatchWidgets-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "Two Step";
-				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your step count from Health to chart your day and show progress toward 10,000 steps.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Two Step reads your steps and walking distance from Health to chart your days and show progress toward 10,000 steps.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

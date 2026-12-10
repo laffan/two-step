@@ -36,6 +36,9 @@ final class StepSync: NSObject {
             sendToWatch(steps: steps, day: now)
             #endif
         }
+        // Keeps the walking pace in the App Group fresh while HealthKit is
+        // readable, for the widgets' distance and time estimate.
+        _ = await StepStore.shared.currentPace(now: now)
         WidgetCenter.shared.reloadAllTimelines()
         return StepCache.shared.best(on: now)
     }

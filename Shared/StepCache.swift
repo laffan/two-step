@@ -22,6 +22,7 @@ struct StepCache {
         static let localDay = "localDay"
         static let companionSteps = "companionSteps"
         static let companionDay = "companionDay"
+        static let pace = "walkingPace"
     }
 
     func recordLocal(_ steps: Int, day: Date = .now) {
@@ -46,6 +47,18 @@ struct StepCache {
     /// paired device's totals.
     func best(on day: Date = .now, fresh local: Int? = nil) -> Int {
         max(local ?? self.local(on: day) ?? 0, companion(on: day) ?? 0)
+    }
+
+    /// The last walking pace worked out from HealthKit, so widgets can still
+    /// estimate distance and time while HealthKit can't be read.
+    var pace: WalkingPace? {
+        guard let data = defaults.data(forKey: Key.pace) else { return nil }
+        return try? JSONDecoder().decode(WalkingPace.self, from: data)
+    }
+
+    func recordPace(_ pace: WalkingPace) {
+        guard let data = try? JSONEncoder().encode(pace) else { return }
+        defaults.set(data, forKey: Key.pace)
     }
 
     private func value(steps stepsKey: String, day dayKey: String, on day: Date) -> Int? {

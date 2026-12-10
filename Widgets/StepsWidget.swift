@@ -3,13 +3,20 @@ import WidgetKit
 
 // One widget source shared by the iPhone and Apple Watch widget extensions.
 // Every family shows steps taken above the steps still needed to reach the
-// daily goal.
+// daily goal. The larger families also show roughly how far and how long a
+// walk that is, at the recent walking pace.
 
 struct StepsEntry: TimelineEntry {
     let date: Date
     let steps: Int
+    var pace: WalkingPace = .typical
 
     var remaining: Int { StepGoal.remaining(after: steps) }
+
+    /// "≈ 2.7 km · 34 min", or nil once the goal is reached.
+    var remainingWalkText: String? {
+        pace.remainingText(for: remaining).map { "≈ \($0)" }
+    }
 }
 
 struct StepsProvider: TimelineProvider {
@@ -35,7 +42,7 @@ struct StepsProvider: TimelineProvider {
                 ?? entry.date.addingTimeInterval(900)
 
             // A zero entry at midnight so yesterday's count doesn't linger.
-            let entries = [entry, StepsEntry(date: tomorrow, steps: 0)]
+            let entries = [entry, StepsEntry(date: tomorrow, steps: 0, pace: entry.pace)]
             completion(Timeline(entries: entries, policy: .after(min(nextRefresh, tomorrow))))
         }
     }
@@ -48,7 +55,8 @@ struct StepsProvider: TimelineProvider {
         if let fresh {
             StepCache.shared.recordLocal(fresh, day: now)
         }
-        return StepsEntry(date: now, steps: StepCache.shared.best(on: now, fresh: fresh))
+        let pace = await StepStore.shared.currentPace(now: now)
+        return StepsEntry(date: now, steps: StepCache.shared.best(on: now, fresh: fresh), pace: pace)
     }
 }
 
@@ -61,7 +69,7 @@ struct StepsWidget: Widget {
                 .containerBackground(.background, for: .widget)
         }
         .configurationDisplayName("Steps")
-        .description("Steps today, and how many are left to reach 10,000.")
+        .description("Steps today, how many are left to reach 10,000, and about how far and how long a walk that is.")
         .supportedFamilies(Self.families)
     }
 
@@ -121,11 +129,21 @@ struct StepsWidgetView: View {
                 .minimumScaleFactor(0.5)
                 .lineLimit(1)
 
-            Text(remainingText)
-                .font(.footnote.weight(.medium))
-                .foregroundStyle(entry.remaining > 0 ? Color.secondary : Theme.accent)
-                .monospacedDigit()
-                .padding(.bottom, 10)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(remainingText)
+                    .font(.footnote.weight(.medium))
+                    .foregroundStyle(entry.remaining > 0 ? Color.secondary : Theme.accent)
+
+                if let walk = entry.remainingWalkText {
+                    Text(walk)
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
+                }
+            }
+            .monospacedDigit()
+            .padding(.bottom, 10)
 
             GeometryReader { geometry in
                 ZStack(alignment: .leading) {
@@ -140,7 +158,8 @@ struct StepsWidgetView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 
-    /// Lock Screen and watch face: two lines.
+    /// Lock Screen and watch face: steps, what's left, and (until the goal
+    /// is reached) about how far and how long that is.
     private var rectangular: some View {
         VStack(alignment: .leading, spacing: 1) {
             Text("\(entry.steps.stepsText) steps")
@@ -149,6 +168,13 @@ struct StepsWidgetView: View {
             Text(remainingText)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
+            if let walk = entry.remainingWalkText {
+                Text(walk)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.8)
+            }
         }
         .monospacedDigit()
         .frame(maxWidth: .infinity, alignment: .leading)

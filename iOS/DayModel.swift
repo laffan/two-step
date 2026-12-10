@@ -71,6 +71,12 @@ final class DayModel {
         await load()
     }
 
+    /// Puts `date`'s day on screen, for the month calendar. The day view
+    /// loads it when it appears. Future days open today.
+    func show(_ date: Date) {
+        day = min(calendar.startOfDay(for: date), calendar.startOfDay(for: .now))
+    }
+
     func goToToday() async {
         day = calendar.startOfDay(for: .now)
         await load()

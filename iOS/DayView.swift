@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct DayView: View {
-    @State private var model = DayModel()
+    @Bindable var model: DayModel
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
@@ -142,5 +142,5 @@ struct DayView: View {
 }
 
 #Preview {
-    DayView()
+    DayView(model: DayModel())
 }

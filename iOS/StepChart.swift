@@ -1,7 +1,7 @@
 import Charts
 import SwiftUI
 
-/// A day of steps as thin bars, with two handles that pick out a stretch of
+/// A day of steps as a bar graph, with two handles that pick out a stretch of
 /// the day. Handles snap to bucket edges. Drag a handle to resize the range,
 /// drag the shaded band to slide it, double-tap to select the whole day.
 struct StepChart: View {
@@ -16,19 +16,29 @@ struct StepChart: View {
 
     private var count: Int { max(buckets.count, 1) }
 
+    /// Space left between neighbouring bars: a fifth of each bar's slot.
+    private let barGap: TimeInterval = TimeInterval(StepStore.bucketMinutes * 60) * 0.2
+
     private var yMax: Int {
         max(buckets.map(\.steps).max() ?? 0, 100)
     }
 
     var body: some View {
-        Chart(buckets) { bucket in
-            BarMark(
-                xStart: .value("Start", bucket.start),
-                xEnd: .value("End", bucket.end.addingTimeInterval(-90)),
-                y: .value("Steps", bucket.steps)
-            )
-            .cornerRadius(1)
-            .foregroundStyle(isSelected(bucket) ? Theme.accent : Color.primary.opacity(0.16))
+        Chart {
+            ForEach(buckets) { bucket in
+                BarMark(
+                    xStart: .value("Start", bucket.start.addingTimeInterval(barGap / 2)),
+                    xEnd: .value("End", bucket.end.addingTimeInterval(-barGap / 2)),
+                    y: .value("Steps", bucket.steps)
+                )
+                .cornerRadius(1)
+                .foregroundStyle(isSelected(bucket) ? Theme.accent : Color.primary.opacity(0.22))
+            }
+
+            // Baseline the bars stand on.
+            RuleMark(y: .value("Zero", 0))
+                .lineStyle(StrokeStyle(lineWidth: 1))
+                .foregroundStyle(Color.primary.opacity(0.12))
         }
         .chartXScale(domain: dayStart...dayEnd)
         .chartYScale(domain: 0...Double(yMax) * 1.08)
